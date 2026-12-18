@@ -1,0 +1,9 @@
+{
+  "amount": 2000,
+  "rate": 5.4,
+  "feePct": 2.5,
+  "fixedFee": 15,
+  "cashPct": 40,
+  "cardFeePct": 1.1,
+  "days": 10
+}
